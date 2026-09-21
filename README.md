@@ -18,3 +18,5 @@
 - Runtime / framework: Streamlit
 - Notable libraries: pandas, numpy, scikit-learn, xgboost, joblib, seaborn, matplotlib
 
+<img width="7548" height="4239" alt="diagram" src="https://github.com/user-attachments/assets/5877c359-1c46-44d7-92fe-27addf266f07" />
+
